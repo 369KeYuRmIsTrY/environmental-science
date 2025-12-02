@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Change - EnviroLearn</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🌱 EnviroLearn</div>
+      <div class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="pollution.html">Pollution</a></li>
+        <li><a href="ecology.html">Ecology</a></li>
+        <li><a href="biodiversity.html">Biodiversity</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="climate.html" class="active">Climate</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="climate-page-hero">
+      <div class="container">
+        <h1>🌡️ Climate Change Impact</h1>
+        <p>Global temperature has risen 1.1°C since pre-industrial times, with accelerating impacts worldwide</p>
+      </div>
+    </section>
+
+    <section class="climate-section">
+      <div class="container">
+        <h2>🌡️ Climate Change Indicators</h2>
+        <p>The IPCC's Sixth Assessment Report (2023) confirms critical climate trends.</p>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">1.1°C</div>
+            <div class="stat-label">Temperature Rise</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">0.20m</div>
+            <div class="stat-label">Sea Level Rise</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">500</div>
+            <div class="stat-label">GtCO₂ Carbon Budget</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">1.5°C</div>
+            <div class="stat-label">Target Limit</div>
+          </div>
+        </div>
+
+        <div class="content-grid">
+          <div class="content-card">
+            <h3>🌡️ Temperature Rise</h3>
+            <p>Global surface temperature has increased by 1.1°C since pre-industrial times:</p>
+            <ul>
+              <li><strong>Warming rate:</strong> 0.2°C per decade</li>
+              <li><strong>Extreme events:</strong> Frequency and intensity increased</li>
+              <li><strong>Heat waves:</strong> More frequent and severe</li>
+              <li><strong>Cold extremes:</strong> Less frequent and severe</li>
+            </ul>
+          </div>
+          <div class="content-card">
+            <h3>🌊 Sea Level Rise</h3>
+            <p>Global mean sea level rose by 0.20m between 1901-2018:</p>
+            <ul>
+              <li><strong>Rate:</strong> 3.7 mm per year (2006-2018)</li>
+              <li><strong>Thermal expansion:</strong> 50% of rise</li>
+              <li><strong>Ice sheet loss:</strong> 40% of rise</li>
+              <li><strong>Glacier loss:</strong> 10% of rise</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="climate-section">
+      <div class="container">
+        <h2>🌡️ Climate Change Indicators</h2>
+        <div class="chart-container">
+          <canvas id="climateChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="climate-section">
+      <div class="container">
+        <h2>🌍 Human Activities & Environmental Degradation</h2>
+        <div class="activities-grid">
+          <div class="activity-card">
+            <h3>🌳 Deforestation</h3>
+            <p>10 million hectares lost annually (2015-2020)</p>
+          </div>
+          <div class="activity-card">
+            <h3>🐟 Overfishing</h3>
+            <p>34% of fish stocks overfished globally</p>
+          </div>
+          <div class="activity-card">
+            <h3>🏙️ Urbanization</h3>
+            <p>68% of world population in cities by 2050</p>
+          </div>
+          <div class="activity-card">
+            <h3>🌾 Agriculture</h3>
+            <p>70% of global freshwater withdrawals</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>🌱 EnviroLearn</h3>
+          <p>Data-driven environmental education platform</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="pollution.html">Pollution</a></li>
+            <li><a href="ecology.html">Ecology</a></li>
+            <li><a href="data.html">Data</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="resources.html">Natural Resources</a></li>
+            <li><a href="biodiversity.html">Biodiversity</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Created by Keyur Mistry</p>
+          <p>keyurmistry334@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EnviroLearn. All Rights Reserved. | Built with ❤️ for environmental awareness</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+  <script>
+    // Climate Chart
+    const climateCtx = document.getElementById('climateChart');
+    if (climateCtx) {
+      new Chart(climateCtx, {
+        type: 'line',
+        data: {
+          labels: ['1880', '1900', '1920', '1940', '1960', '1980', '2000', '2020', '2024'],
+          datasets: [{
+            label: 'Global Temperature Anomaly (°C)',
+            data: [-0.2, -0.1, -0.05, 0.1, 0.0, 0.2, 0.4, 0.9, 1.1],
+            borderColor: '#ff6384',
+            backgroundColor: 'rgba(255, 99, 132, 0.1)',
+            borderWidth: 3,
+            fill: true,
+            tension: 0.4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
+          },
+          scales: {
+            y: {
+              beginAtZero: false,
+              title: { display: true, text: 'Temperature Anomaly (°C)' }
+            },
+            x: {
+              title: { display: true, text: 'Year' }
+            }
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

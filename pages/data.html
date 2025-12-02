@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Visualizations - EnviroLearn</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🌱 EnviroLearn</div>
+      <div class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="pollution.html">Pollution</a></li>
+        <li><a href="ecology.html">Ecology</a></li>
+        <li><a href="biodiversity.html">Biodiversity</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="climate.html">Climate</a></li>
+        <li><a href="data.html" class="active">Data</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="data-page-hero">
+      <div class="container">
+        <h1>📊 Interactive Data Visualizations</h1>
+        <p>Comprehensive environmental data charts, graphs, and interactive visualizations</p>
+      </div>
+    </section>
+
+    <section class="data-section">
+      <div class="container">
+        <h2>🌍 Global Pollution Distribution</h2>
+        <div class="chart-container">
+          <canvas id="pollutionChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section">
+      <div class="container">
+        <h2>⚡ Energy Flow in Ecosystems</h2>
+        <div class="chart-container">
+          <canvas id="ecologyChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section">
+      <div class="container">
+        <h2>🐾 Global Species Distribution</h2>
+        <div class="chart-container">
+          <canvas id="biodiversityChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section">
+      <div class="container">
+        <h2>🌱 Natural Resource Utilization</h2>
+        <div class="chart-container">
+          <canvas id="resourcesChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section">
+      <div class="container">
+        <h2>🌡️ Climate Change Indicators</h2>
+        <div class="chart-container">
+          <canvas id="climateChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section">
+      <div class="container">
+        <h2>💧 Global Water Stress</h2>
+        <div class="chart-container">
+          <canvas id="waterChart"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>🌱 EnviroLearn</h3>
+          <p>Data-driven environmental education platform</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="pollution.html">Pollution</a></li>
+            <li><a href="ecology.html">Ecology</a></li>
+            <li><a href="biodiversity.html">Biodiversity</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="climate.html">Climate Change</a></li>
+            <li><a href="resources.html">Natural Resources</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Created by Keyur Mistry</p>
+          <p>keyurmistry334@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EnviroLearn. All Rights Reserved. | Built with ❤️ for environmental awareness</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+  <script>
+    // All Charts
+    Chart.defaults.font.family = 'Segoe UI, Tahoma, Geneva, Verdana, sans-serif';
+    Chart.defaults.font.size = 12;
+    Chart.defaults.color = '#333';
+
+    // Pollution Chart
+    const pollutionCtx = document.getElementById('pollutionChart');
+    if (pollutionCtx) {
+      new Chart(pollutionCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Air Pollution (PM2.5)', 'Water Pollution', 'Soil Contamination', 'Noise Pollution', 'Light Pollution'],
+          datasets: [{
+            label: 'Global Pollution Impact (%)',
+            data: [42, 28, 18, 8, 4],
+            backgroundColor: ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#feca57'],
+            borderWidth: 2,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { padding: 20, usePointStyle: true } }
+          }
+        }
+      });
+    }
+
+    // Ecology Chart
+    const ecologyCtx = document.getElementById('ecologyChart');
+    if (ecologyCtx) {
+      new Chart(ecologyCtx, {
+        type: 'bar',
+        data: {
+          labels: ['Producers (Plants)', 'Primary Consumers (Herbivores)', 'Secondary Consumers (Carnivores)', 'Tertiary Consumers (Top Predators)'],
+          datasets: [{
+            label: 'Energy Available (kcal/m²/year)',
+            data: [15000, 1500, 150, 15],
+            backgroundColor: ['#66bb6a', '#42a5f5', '#ffa726', '#ef5350'],
+            borderWidth: 1,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: 'Energy (kcal/m²/year)' } } }
+        }
+      });
+    }
+
+    // Biodiversity Chart
+    const biodiversityCtx = document.getElementById('biodiversityChart');
+    if (biodiversityCtx) {
+      new Chart(biodiversityCtx, {
+        type: 'pie',
+        data: {
+          labels: ['Insects (1.5M+ species)', 'Plants (390K species)', 'Fish (35K species)', 'Birds (11K species)', 'Mammals (6.5K species)', 'Reptiles (10K species)', 'Amphibians (7K species)'],
+          datasets: [{
+            label: 'Estimated Species Count',
+            data: [1500000, 390000, 35000, 11000, 6500, 10000, 7000],
+            backgroundColor: ['#ff6384', '#36a2eb', '#ffcd56', '#4bc0c0', '#9966ff', '#ff9f40', '#c9cbcf'],
+            borderWidth: 2,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { padding: 15, usePointStyle: true } } }
+        }
+      });
+    }
+
+    // Resources Chart
+    const resourcesCtx = document.getElementById('resourcesChart');
+    if (resourcesCtx) {
+      new Chart(resourcesCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Fossil Fuels (Non-renewable)', 'Renewable Energy', 'Minerals & Metals', 'Biomass', 'Nuclear'],
+          datasets: [{
+            label: 'Global Energy Mix (%)',
+            data: [35, 29, 20, 12, 4],
+            backgroundColor: ['#ef5350', '#66bb6a', '#42a5f5', '#ffa726', '#ab47bc'],
+            borderWidth: 2,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { padding: 20, usePointStyle: true } } }
+        }
+      });
+    }
+
+    // Climate Chart
+    const climateCtx = document.getElementById('climateChart');
+    if (climateCtx) {
+      new Chart(climateCtx, {
+        type: 'line',
+        data: {
+          labels: ['1880', '1900', '1920', '1940', '1960', '1980', '2000', '2020', '2024'],
+          datasets: [{
+            label: 'Global Temperature Anomaly (°C)',
+            data: [-0.2, -0.1, -0.05, 0.1, 0.0, 0.2, 0.4, 0.9, 1.1],
+            borderColor: '#ff6384',
+            backgroundColor: 'rgba(255, 99, 132, 0.1)',
+            borderWidth: 3,
+            fill: true,
+            tension: 0.4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { beginAtZero: false, title: { display: true, text: 'Temperature Anomaly (°C)' } },
+            x: { title: { display: true, text: 'Year' } }
+          }
+        }
+      });
+    }
+
+    // Water Chart
+    const waterCtx = document.getElementById('waterChart');
+    if (waterCtx) {
+      new Chart(waterCtx, {
+        type: 'bar',
+        data: {
+          labels: ['Low Stress', 'Low-Medium Stress', 'Medium-High Stress', 'High Stress', 'Extremely High Stress'],
+          datasets: [{
+            label: 'Population Affected (Millions)',
+            data: [2800, 1800, 1200, 800, 600],
+            backgroundColor: ['#66bb6a', '#ffa726', '#ff9800', '#f57c00', '#d84315'],
+            borderWidth: 1,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: 'Population (Millions)' } } }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

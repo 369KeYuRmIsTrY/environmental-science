@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Resources - EnviroLearn</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🌱 EnviroLearn</div>
+      <div class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="pollution.html">Pollution</a></li>
+        <li><a href="ecology.html">Ecology</a></li>
+        <li><a href="biodiversity.html">Biodiversity</a></li>
+        <li><a href="resources.html" class="active">Resources</a></li>
+        <li><a href="climate.html">Climate</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="resources-page-hero">
+      <div class="container">
+        <h1>💧 Natural Resources & Sustainability</h1>
+        <p>Resource extraction has tripled over 50 years, with renewable energy adoption accelerating globally</p>
+      </div>
+    </section>
+
+    <section class="resources-section">
+      <div class="container">
+        <h2>🌍 Resource Extraction Trends</h2>
+        <p>The UNEP Global Resources Outlook 2024 reveals critical data on global resource consumption.</p>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">92B</div>
+            <div class="stat-label">Tons Extracted (2017)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">27B</div>
+            <div class="stat-label">Tons Extracted (1970)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">60%</div>
+            <div class="stat-label">Higher Consumption</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">70%</div>
+            <div class="stat-label">Waste Increase by 2050</div>
+          </div>
+        </div>
+
+        <div class="content-grid">
+          <div class="content-card">
+            <h3>⚡ Energy Transition</h3>
+            <p>Renewable energy adoption is accelerating globally:</p>
+            <ul>
+              <li><strong>Solar power:</strong> Costs dropped 89% (2010-2022)</li>
+              <li><strong>Wind power:</strong> Costs dropped 70% (2010-2022)</li>
+              <li><strong>Renewable capacity:</strong> 295 GW added in 2022</li>
+              <li><strong>Investment:</strong> $495 billion in 2022</li>
+            </ul>
+          </div>
+          <div class="content-card">
+            <h3>💧 Water Resources</h3>
+            <p>Water scarcity affects billions of people globally:</p>
+            <ul>
+              <li><strong>2.3 billion people</strong> affected by water scarcity</li>
+              <li><strong>700 million people</strong> could be displaced by 2030</li>
+              <li><strong>70% of freshwater</strong> used for agriculture</li>
+              <li><strong>Water stress</strong> increasing in many regions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resources-section">
+      <div class="container">
+        <h2>🌱 Natural Resource Utilization</h2>
+        <div class="chart-container">
+          <canvas id="resourcesChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="resources-section">
+      <div class="container">
+        <h2>♻️ Sustainable Management</h2>
+        <div class="management-grid">
+          <div class="management-card">
+            <h3>🔄 Reduce Consumption</h3>
+            <p>Minimize resource use through efficiency and conservation</p>
+          </div>
+          <div class="management-card">
+            <h3>♻️ Recycle Materials</h3>
+            <p>Convert waste materials into new products</p>
+          </div>
+          <div class="management-card">
+            <h3>🌱 Renewable Energy</h3>
+            <p>Transition to sustainable energy sources</p>
+          </div>
+          <div class="management-card">
+            <h3>🌍 Circular Economy</h3>
+            <p>Design systems to eliminate waste and pollution</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>🌱 EnviroLearn</h3>
+          <p>Data-driven environmental education platform</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="pollution.html">Pollution</a></li>
+            <li><a href="ecology.html">Ecology</a></li>
+            <li><a href="data.html">Data</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="climate.html">Climate Change</a></li>
+            <li><a href="biodiversity.html">Biodiversity</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Created by Keyur Mistry</p>
+          <p>keyurmistry334@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EnviroLearn. All Rights Reserved. | Built with ❤️ for environmental awareness</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+  <script>
+    // Resources Chart
+    const resourcesCtx = document.getElementById('resourcesChart');
+    if (resourcesCtx) {
+      new Chart(resourcesCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Fossil Fuels (Non-renewable)', 'Renewable Energy', 'Minerals & Metals', 'Biomass', 'Nuclear'],
+          datasets: [{
+            label: 'Global Energy Mix (%)',
+            data: [35, 29, 20, 12, 4],
+            backgroundColor: ['#ef5350', '#66bb6a', '#42a5f5', '#ffa726', '#ab47bc'],
+            borderWidth: 2,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                padding: 20,
+                usePointStyle: true
+              }
+            }
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

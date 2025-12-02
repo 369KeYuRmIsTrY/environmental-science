@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodiversity & Conservation - EnviroLearn</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">🌱 EnviroLearn</div>
+      <div class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="pollution.html">Pollution</a></li>
+        <li><a href="ecology.html">Ecology</a></li>
+        <li><a href="biodiversity.html" class="active">Biodiversity</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="climate.html">Climate</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="biodiversity-page-hero">
+      <div class="container">
+        <h1>🐾 Biodiversity Crisis & Conservation</h1>
+        <p>69% average decline in global wildlife populations since 1970, with freshwater species declining 83%</p>
+      </div>
+    </section>
+
+    <section class="biodiversity-section">
+      <div class="container">
+        <h2>📉 Biodiversity Loss Statistics</h2>
+        <p>The WWF's Living Planet Report 2022 reveals alarming trends in global wildlife populations.</p>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">69%</div>
+            <div class="stat-label">Average Wildlife Decline</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">83%</div>
+            <div class="stat-label">Freshwater Species Decline</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">94%</div>
+            <div class="stat-label">Latin America Decline</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">28%</div>
+            <div class="stat-label">Species Threatened</div>
+          </div>
+        </div>
+
+        <div class="content-grid">
+          <div class="content-card">
+            <h3>🦧 Species Extinction Crisis</h3>
+            <p>The IUCN Red List shows that 28% of assessed species are threatened with extinction:</p>
+            <ul>
+              <li><strong>41% of amphibians</strong> are threatened</li>
+              <li><strong>26% of mammals</strong> are threatened</li>
+              <li><strong>14% of birds</strong> are threatened</li>
+              <li><strong>37% of sharks and rays</strong> are threatened</li>
+            </ul>
+          </div>
+          <div class="content-card">
+            <h3>🛡️ Conservation Success Stories</h3>
+            <p>Conservation efforts have successfully prevented extinctions:</p>
+            <ul>
+              <li><strong>21-32 bird extinctions</strong> prevented since 1993</li>
+              <li><strong>7-16 mammal extinctions</strong> prevented since 1993</li>
+              <li><strong>16.64% of terrestrial areas</strong> now protected</li>
+              <li><strong>7.74% of marine areas</strong> now protected</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="biodiversity-section">
+      <div class="container">
+        <h2>🌍 Global Species Distribution</h2>
+        <div class="chart-container">
+          <canvas id="biodiversityChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="biodiversity-section">
+      <div class="container">
+        <h2>🌱 Conservation Strategies</h2>
+        <div class="strategies-grid">
+          <div class="strategy-card">
+            <h3>🏞️ Habitat Preservation</h3>
+            <p>Protecting natural habitats from destruction and degradation</p>
+          </div>
+          <div class="strategy-card">
+            <h3>🔄 Restoration Projects</h3>
+            <p>Restoring degraded ecosystems to their natural state</p>
+          </div>
+          <div class="strategy-card">
+            <h3>♻️ Sustainable Management</h3>
+            <p>Managing resources sustainably for long-term conservation</p>
+          </div>
+          <div class="strategy-card">
+            <h3>⚖️ Legal Protection</h3>
+            <p>Legal frameworks to protect endangered species</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>🌱 EnviroLearn</h3>
+          <p>Data-driven environmental education platform</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="pollution.html">Pollution</a></li>
+            <li><a href="ecology.html">Ecology</a></li>
+            <li><a href="data.html">Data</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="climate.html">Climate Change</a></li>
+            <li><a href="resources.html">Natural Resources</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Created by Keyur Mistry</p>
+          <p>keyurmistry334@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EnviroLearn. All Rights Reserved. | Built with ❤️ for environmental awareness</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+  <script>
+    // Biodiversity Chart
+    const biodiversityCtx = document.getElementById('biodiversityChart');
+    if (biodiversityCtx) {
+      new Chart(biodiversityCtx, {
+        type: 'pie',
+        data: {
+          labels: ['Insects (1.5M+ species)', 'Plants (390K species)', 'Fish (35K species)', 'Birds (11K species)', 'Mammals (6.5K species)', 'Reptiles (10K species)', 'Amphibians (7K species)'],
+          datasets: [{
+            label: 'Estimated Species Count',
+            data: [1500000, 390000, 35000, 11000, 6500, 10000, 7000],
+            backgroundColor: ['#ff6384', '#36a2eb', '#ffcd56', '#4bc0c0', '#9966ff', '#ff9f40', '#c9cbcf'],
+            borderWidth: 2,
+            borderColor: '#fff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                padding: 15,
+                usePointStyle: true
+              }
+            }
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

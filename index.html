@@ -3,322 +3,312 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Environmental Science - Comprehensive Data & Research</title>
-  <meta name="description" content="Explore comprehensive environmental science data, pollution statistics, biodiversity trends, and conservation efforts with real-world research and interactive visualizations.">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <title>EnviroLearn - Environmental Science Education Platform</title>
+  <meta name="description" content="Comprehensive environmental science education platform with data-driven insights, research findings, and interactive visualizations.">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/home.css">
 </head>
 <body>
   <!-- Navigation -->
   <header>
     <nav>
-      <div class="logo"> EnviroLearn</div>
+      <div class="logo">🌱 EnviroLearn</div>
       <div class="mobile-menu-toggle">
         <span></span>
         <span></span>
         <span></span>
       </div>
       <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#intro">Introduction</a></li>
-        <li><a href="#pollution">Pollution</a></li>
-        <li><a href="#ecology">Ecology</a></li>
-        <li><a href="#biodiversity">Biodiversity</a></li>
-        <li><a href="#resources">Resources</a></li>
-        <li><a href="#human">Human Impact</a></li>
-        <li><a href="#infographics">Data Visualizations</a></li>
-        <li><a href="#references">References</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="pages/pollution.html">Pollution</a></li>
+        <li><a href="pages/ecology.html">Ecology</a></li>
+        <li><a href="pages/biodiversity.html">Biodiversity</a></li>
+        <li><a href="pages/resources.html">Resources</a></li>
+        <li><a href="pages/climate.html">Climate</a></li>
+        <li><a href="pages/data.html">Data</a></li>
+        <li><a href="pages/about.html">About</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- Home Section -->
-  <section id="home" class="section home-section">
-    <h1>🌍 Environmental Science: Data-Driven Insights</h1>
-    <p>Explore comprehensive environmental data, research findings, and interactive visualizations to understand our planet's challenges and solutions.</p>
-    <div class="stats-preview">
-      <div class="stat-item">
-        <span class="stat-number">7.9B</span>
-        <span class="stat-label">Global Population</span>
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>🌍 Environmental Science: Data-Driven Insights</h1>
+        <p>Explore comprehensive environmental data, research findings, and interactive visualizations to understand our planet's challenges and solutions.</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">7.9B</span>
+            <span class="stat-label">Global Population</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">69%</span>
+            <span class="stat-label">Wildlife Decline</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">1.5°C</span>
+            <span class="stat-label">Temperature Rise</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">8M</span>
+            <span class="stat-label">Tons Plastic/Year</span>
+          </div>
+        </div>
+        <div class="hero-buttons">
+          <a href="pages/pollution.html" class="btn btn-primary">Explore Data</a>
+          <a href="pages/about.html" class="btn btn-secondary">Learn More</a>
+        </div>
       </div>
-      <div class="stat-item">
-        <span class="stat-number">69%</span>
-        <span class="stat-label">Wildlife Decline</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">1.5°C</span>
-        <span class="stat-label">Temperature Rise</span>
-      </div>
-    </div>
-    <button onclick="document.querySelector('#intro').scrollIntoView({behavior:'smooth'})">Start Exploring</button>
-  </section>
+    </section>
 
-  <!-- Introduction Section -->
-  <section id="intro" class="section card-section">
-    <h2><span>🌱</span> Introduction to Environmental Studies</h2>
-    <p>Environmental science is an interdisciplinary field that integrates physical, biological, and information sciences to study the environment and solve environmental problems. It encompasses ecology, biology, physics, chemistry, plant science, zoology, mineralogy, oceanography, limnology, soil science, geology, atmospheric science, and geography.</p>
-    <p><strong>Key Focus Areas:</strong></p>
-    <ul>
-      <li>Understanding natural systems and human-environment interactions</li>
-      <li>Analyzing environmental problems and their causes</li>
-      <li>Developing sustainable solutions and conservation strategies</li>
-      <li>Monitoring environmental changes and their impacts</li>
-    </ul>
-  </section>
+    <!-- Quick Overview Section -->
+    <section class="overview-section">
+      <div class="container">
+        <h2>🌱 Environmental Science Overview</h2>
+        <p>Environmental science is an interdisciplinary field that integrates physical, biological, and information sciences to study the environment and solve environmental problems.</p>
+        
+        <div class="overview-grid">
+          <div class="overview-card">
+            <div class="card-icon">💨</div>
+            <h3>Pollution Crisis</h3>
+            <p>Global pollution affects air, water, soil, and ecosystems worldwide, with severe health and environmental impacts.</p>
+            <a href="pages/pollution.html" class="card-link">Learn More →</a>
+          </div>
+          
+          <div class="overview-card">
+            <div class="card-icon">🌿</div>
+            <h3>Ecosystem Dynamics</h3>
+            <p>Understanding energy flow, food webs, and ecosystem services that support life on Earth.</p>
+            <a href="pages/ecology.html" class="card-link">Explore →</a>
+          </div>
+          
+          <div class="overview-card">
+            <div class="card-icon">🐾</div>
+            <h3>Biodiversity Loss</h3>
+            <p>69% decline in global wildlife populations since 1970, with freshwater species declining 83%.</p>
+            <a href="pages/biodiversity.html" class="card-link">Discover →</a>
+          </div>
+          
+          <div class="overview-card">
+            <div class="card-icon">💧</div>
+            <h3>Natural Resources</h3>
+            <p>Resource extraction has tripled over 50 years, with renewable energy adoption accelerating globally.</p>
+            <a href="pages/resources.html" class="card-link">Study →</a>
+          </div>
+          
+          <div class="overview-card">
+            <div class="card-icon">🌡️</div>
+            <h3>Climate Change</h3>
+            <p>Global temperature has risen 1.1°C since pre-industrial times, with accelerating impacts worldwide.</p>
+            <a href="pages/climate.html" class="card-link">Investigate →</a>
+          </div>
+          
+          <div class="overview-card">
+            <div class="card-icon">📊</div>
+            <h3>Data Visualizations</h3>
+            <p>Interactive charts, graphs, and infographics showing environmental trends and statistics.</p>
+            <a href="pages/data.html" class="card-link">View Data →</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Pollution Section -->
-  <section id="pollution" class="section card-section">
-    <h2><span>💨</span> Pollution: Global Crisis & Data</h2>
-    
-    <h3>🌬️ Air Pollution</h3>
-    <p><strong>Global Impact:</strong> According to the 2023 IQAir World Air Quality Report, only 10 countries met the WHO's annual PM2.5 guideline of 5 µg/m³. The most polluted countries include:</p>
-    <ul>
-      <li><strong>India:</strong> Average PM2.5 of 54.4 µg/m³ (10.8x WHO guideline)</li>
-      <li><strong>Pakistan:</strong> Average PM2.5 of 73.7 µg/m³ (14.7x WHO guideline)</li>
-      <li><strong>China:</strong> Average PM2.5 of 29.8 µg/m³ (6x WHO guideline)</li>
-    </ul>
-    
-    <h3>💧 Water Pollution</h3>
-    <p><strong>Marine Pollution:</strong> The UN estimates that 8 million tons of plastic enter our oceans annually, equivalent to dumping one garbage truck of plastic every minute. By 2050, there could be more plastic than fish in the ocean by weight.</p>
-    
-    <h3>🏭 Industrial Pollution</h3>
-    <p><strong>Health Impacts:</strong> The WHO reports that air pollution causes 7 million premature deaths annually worldwide, with 91% of the global population living in areas exceeding WHO air quality guidelines.</p>
-    
-    <p><strong>Sources:</strong> <a href="https://www.iqair.com/us/newsroom/waqr-2023-pr" target="_blank">IQAir World Air Quality Report 2023</a> | <a href="https://www.who.int/data/gho/data/themes/air-pollution" target="_blank">WHO Air Pollution Data</a> | <a href="https://www.unep.org/interactive/beat-plastic-pollution/" target="_blank">UNEP Plastic Pollution</a></p>
-  </section>
+    <!-- Key Statistics Section -->
+    <section class="stats-section">
+      <div class="container">
+        <h2>📈 Key Environmental Statistics</h2>
+        <p class="stats-intro">Critical environmental indicators showing the current state of our planet and the urgent need for action</p>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">🌬️</div>
+            <h3>Air Quality Crisis</h3>
+            <div class="stat-value">99%</div>
+            <div class="stat-label">of global population breathes air exceeding WHO guidelines</div>
+            <div class="stat-trend negative">↗️ +2.3% annually</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">🌊</div>
+            <h3>Ocean Pollution</h3>
+            <div class="stat-value">11M</div>
+            <div class="stat-label">tons of plastic enter oceans annually</div>
+            <div class="stat-trend negative">↗️ +1.2M tons/year</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">🌳</div>
+            <h3>Deforestation</h3>
+            <div class="stat-value">12M</div>
+            <div class="stat-label">hectares of forest lost annually</div>
+            <div class="stat-trend negative">↗️ 1.2% of global forests/year</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">🌡️</div>
+            <h3>Climate Change</h3>
+            <div class="stat-value">1.1°C</div>
+            <div class="stat-label">global temperature rise since 1880</div>
+            <div class="stat-trend negative">↗️ +0.2°C per decade</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">⚡</div>
+            <h3>Renewable Energy</h3>
+            <div class="stat-value">30%</div>
+            <div class="stat-label">of global energy mix from renewables</div>
+            <div class="stat-trend positive">↗️ +3.2% annually</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">💧</div>
+            <h3>Water Scarcity</h3>
+            <div class="stat-value">2.3B</div>
+            <div class="stat-label">people affected by water stress</div>
+            <div class="stat-trend negative">↗️ +200M by 2030</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">🦧</div>
+            <h3>Biodiversity Loss</h3>
+            <div class="stat-value">69%</div>
+            <div class="stat-label">decline in wildlife populations since 1970</div>
+            <div class="stat-trend negative">↘️ -2.5% annually</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">🏭</div>
+            <h3>Carbon Emissions</h3>
+            <div class="stat-value">36.8B</div>
+            <div class="stat-label">tons CO₂ emitted globally in 2023</div>
+            <div class="stat-trend negative">↗️ +1.1% from 2022</div>
+          </div>
+          
+          <div class="stat-card">
+            <div class="stat-icon">🌾</div>
+            <h3>Soil Degradation</h3>
+            <div class="stat-value">33%</div>
+            <div class="stat-label">of global soil is moderately to highly degraded</div>
+            <div class="stat-trend negative">↗️ +12M hectares/year</div>
+          </div>
+        </div>
+        
+        <div class="stats-summary">
+          <div class="summary-card critical">
+            <h3>🚨 Critical Status</h3>
+            <p>6 out of 9 planetary boundaries have been exceeded, indicating severe environmental stress</p>
+          </div>
+          <div class="summary-card action">
+            <h3>⚡ Action Required</h3>
+            <p>Immediate global action needed to prevent irreversible environmental damage</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Ecology Section -->
-  <section id="ecology" class="section card-section">
-    <h2><span>🌿</span> Ecology & Ecosystem Dynamics</h2>
-    
-    <h3>🔄 Energy Flow in Ecosystems</h3>
-    <p>Energy flows through ecosystems in a unidirectional manner, following the 10% rule: only about 10% of energy is transferred from one trophic level to the next.</p>
-    <ul>
-      <li><strong>Producers (Plants):</strong> Convert solar energy to chemical energy via photosynthesis</li>
-      <li><strong>Primary Consumers (Herbivores):</strong> Consume 10% of producer energy</li>
-      <li><strong>Secondary Consumers (Carnivores):</strong> Consume 10% of primary consumer energy</li>
-      <li><strong>Tertiary Consumers (Top Predators):</strong> Consume 10% of secondary consumer energy</li>
-    </ul>
-    
-    <h3>🌐 Food Web Complexity</h3>
-    <p>Modern food webs can contain thousands of species with complex interactions. The loss of even a single species can cascade through entire ecosystems, affecting multiple trophic levels.</p>
-    
-    <h3>🌱 Ecosystem Services</h3>
-    <p>Ecosystems provide essential services valued at $125-140 trillion annually globally, including:</p>
-    <ul>
-      <li>Climate regulation and carbon sequestration</li>
-      <li>Water purification and flood control</li>
-      <li>Pollination and soil formation</li>
-      <li>Recreation and cultural value</li>
-    </ul>
-  </section>
+    <!-- Latest Research Section -->
+    <section class="research-section">
+      <div class="container">
+        <h2>🔬 Latest Research & Reports</h2>
+        <div class="research-grid">
+          <div class="research-card">
+            <div class="research-date">2024</div>
+            <h3>UNEP Global Resources Outlook</h3>
+            <p>Comprehensive analysis of global resource extraction trends and sustainability challenges.</p>
+            <div class="research-tags">
+              <span class="tag">Resources</span>
+              <span class="tag">Sustainability</span>
+            </div>
+          </div>
+          
+          <div class="research-card">
+            <div class="research-date">2023</div>
+            <h3>IPCC Sixth Assessment Report</h3>
+            <p>Latest climate science findings and projections for global temperature rise and impacts.</p>
+            <div class="research-tags">
+              <span class="tag">Climate</span>
+              <span class="tag">Science</span>
+            </div>
+          </div>
+          
+          <div class="research-card">
+            <div class="research-date">2023</div>
+            <h3>IQAir World Air Quality Report</h3>
+            <p>Global air pollution data showing only 10 countries meet WHO air quality guidelines.</p>
+            <div class="research-tags">
+              <span class="tag">Air Quality</span>
+              <span class="tag">Health</span>
+            </div>
+          </div>
+          
+          <div class="research-card">
+            <div class="research-date">2022</div>
+            <h3>WWF Living Planet Report</h3>
+            <p>69% average decline in global wildlife populations over 50 years of monitoring.</p>
+            <div class="research-tags">
+              <span class="tag">Biodiversity</span>
+              <span class="tag">Conservation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Biodiversity Section -->
-  <section id="biodiversity" class="section card-section">
-    <h2><span>🐾</span> Biodiversity Crisis & Conservation</h2>
-    
-    <h3>📉 Biodiversity Loss Statistics</h3>
-    <p>The WWF's Living Planet Report 2022 reveals alarming trends:</p>
-    <ul>
-      <li><strong>69% average decline</strong> in global wildlife populations since 1970</li>
-      <li><strong>Freshwater species:</strong> 83% decline (highest of any ecosystem)</li>
-      <li><strong>Latin America & Caribbean:</strong> 94% decline in monitored populations</li>
-      <li><strong>Africa:</strong> 66% decline in monitored populations</li>
-    </ul>
-    
-    <h3>🦧 Species Extinction Crisis</h3>
-    <p>The IUCN Red List shows that 28% of assessed species are threatened with extinction, including:</p>
-    <ul>
-      <li>41% of amphibians</li>
-      <li>26% of mammals</li>
-      <li>14% of birds</li>
-      <li>37% of sharks and rays</li>
-    </ul>
-    
-    <h3>🛡️ Conservation Success Stories</h3>
-    <p>Conservation efforts have successfully prevented 21-32 bird and 7-16 mammal extinctions since 1993. Protected areas now cover 16.64% of terrestrial and 7.74% of marine areas globally.</p>
-    
-    <p><strong>Sources:</strong> <a href="https://www.worldwildlife.org/press-releases/catastrophic-73-decline-in-the-average-size-of-global-wildlife-populations-in-just-50-years-reveals-a-system-in-peril" target="_blank">WWF Living Planet Report 2022</a> | <a href="https://www.iucnredlist.org/" target="_blank">IUCN Red List</a></p>
-  </section>
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>🌱 Take Action for Our Planet</h2>
+          <p>Join millions of people worldwide in understanding and addressing environmental challenges through education and action.</p>
+          <div class="cta-buttons">
+            <a href="pages/data.html" class="btn btn-primary">Explore Data</a>
+            <a href="pages/about.html" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  <!-- Natural Resources Section -->
-  <section id="resources" class="section card-section">
-    <h2><span>💧</span> Natural Resources & Sustainability</h2>
-    
-    <h3>🌍 Resource Extraction Trends</h3>
-    <p>The UNEP Global Resources Outlook 2024 reveals critical data:</p>
-    <ul>
-      <li><strong>Tripled extraction:</strong> Global natural resource extraction increased from 27 billion tons in 1970 to 92 billion tons in 2017</li>
-      <li><strong>Material footprint:</strong> High-income countries consume 60% more materials per capita than upper-middle-income countries</li>
-      <li><strong>Waste generation:</strong> Global waste generation is projected to increase 70% by 2050</li>
-    </ul>
-    
-    <h3>⚡ Energy Transition</h3>
-    <p>Renewable energy adoption is accelerating globally:</p>
-    <ul>
-      <li><strong>Solar power:</strong> Costs dropped 89% between 2010-2022</li>
-      <li><strong>Wind power:</strong> Costs dropped 70% between 2010-2022</li>
-      <li><strong>Renewable capacity:</strong> 295 GW added in 2022 alone</li>
-      <li><strong>Investment:</strong> $495 billion invested in renewables in 2022</li>
-    </ul>
-    
-    <h3>💧 Water Resources</h3>
-    <p>Water scarcity affects 2.3 billion people globally, with projections showing 700 million people could be displaced by 2030 due to water scarcity.</p>
-    
-    <p><strong>Sources:</strong> <a href="https://www.unep.org/resources/Global-Resource-Outlook-2024" target="_blank">UNEP Global Resources Outlook 2024</a> | <a href="https://www.irena.org/publications/2023/Aug/Renewable-energy-statistics-2023" target="_blank">IRENA Renewable Energy Statistics</a></p>
-  </section>
-
-  <!-- Human & Environment Section -->
-  <section id="human" class="section card-section">
-    <h2><span>👥</span> Human-Environment Interactions</h2>
-    
-    <h3>🌡️ Climate Change Impact</h3>
-    <p>The IPCC's Sixth Assessment Report (2023) confirms:</p>
-    <ul>
-      <li><strong>Temperature rise:</strong> Global surface temperature has increased by 1.1°C since pre-industrial times</li>
-      <li><strong>Sea level rise:</strong> Global mean sea level rose by 0.20m between 1901-2018</li>
-      <li><strong>Extreme events:</strong> Frequency and intensity of extreme weather events have increased</li>
-      <li><strong>Carbon budget:</strong> Remaining carbon budget for 1.5°C target is 500 GtCO₂ (as of 2020)</li>
-    </ul>
-    
-    <h3>🏭 Human Activities & Environmental Degradation</h3>
-    <p>Key drivers of environmental change include:</p>
-    <ul>
-      <li><strong>Deforestation:</strong> 10 million hectares lost annually (2015-2020)</li>
-      <li><strong>Overfishing:</strong> 34% of fish stocks overfished globally</li>
-      <li><strong>Urbanization:</strong> 68% of world population projected to live in cities by 2050</li>
-      <li><strong>Agriculture:</strong> Accounts for 70% of global freshwater withdrawals</li>
-    </ul>
-    
-    <h3>♻️ Sustainable Development Goals</h3>
-    <p>The UN's 17 SDGs provide a framework for balancing economic development with environmental protection. Progress tracking shows mixed results, with climate action (SDG 13) and life below water (SDG 14) showing concerning trends.</p>
-    
-    <p><strong>Sources:</strong> <a href="https://www.ipcc.ch/report/ar6/wg1/" target="_blank">IPCC AR6 Report</a> | <a href="https://www.fao.org/state-of-forests/en/" target="_blank">FAO State of Forests</a> | <a href="https://sdgs.un.org/goals" target="_blank">UN Sustainable Development Goals</a></p>
-  </section>
-
-  <!-- Infographics Section -->
-  <section id="infographics" class="section">
-    <h2>📊 Interactive Data Visualizations</h2>
-    <div class="charts-container">
-      <div class="chart-item">
-        <h3>🌍 Global Pollution Distribution</h3>
-        <canvas id="pollutionChart"></canvas>
-      </div>
-      <div class="chart-item">
-        <h3>⚡ Energy Flow in Ecosystems</h3>
-        <canvas id="ecologyChart"></canvas>
-      </div>
-      <div class="chart-item">
-        <h3>🐾 Global Species Distribution</h3>
-        <canvas id="biodiversityChart"></canvas>
-      </div>
-      <div class="chart-item">
-        <h3>🌱 Natural Resource Utilization</h3>
-        <canvas id="resourcesChart"></canvas>
-      </div>
-      <div class="chart-item">
-        <h3>🌡️ Climate Change Indicators</h3>
-        <canvas id="climateChart"></canvas>
-      </div>
-      <div class="chart-item">
-        <h3>💧 Global Water Stress</h3>
-        <canvas id="waterChart"></canvas>
-      </div>
-    </div>
-  </section>
-
-  <!-- References Section -->
-  <section id="references" class="section">
-    <h2>📚 Comprehensive References & Data Sources</h2>
-    <div class="references-grid">
-      <div class="reference-category">
-        <h3>🌬️ Air Quality & Pollution</h3>
-        <ul>
-          <li><strong>IQAir World Air Quality Report 2023</strong> – <a href="https://www.iqair.com/us/newsroom/waqr-2023-pr" target="_blank">iqair.com</a></li>
-          <li><strong>WHO Air Pollution Database</strong> – <a href="https://www.who.int/data/gho/data/themes/air-pollution" target="_blank">who.int</a></li>
-          <li><strong>UNEP Air Quality Monitoring</strong> – <a href="https://www.unep.org/explore-topics/air" target="_blank">unep.org</a></li>
-        </ul>
-      </div>
-      
-      <div class="reference-category">
-        <h3>🐾 Biodiversity & Conservation</h3>
-        <ul>
-          <li><strong>WWF Living Planet Report 2022</strong> – <a href="https://www.worldwildlife.org/press-releases/catastrophic-73-decline-in-the-average-size-of-global-wildlife-populations-in-just-50-years-reveals-a-system-in-peril" target="_blank">worldwildlife.org</a></li>
-          <li><strong>IUCN Red List of Threatened Species</strong> – <a href="https://www.iucnredlist.org/" target="_blank">iucnredlist.org</a></li>
-          <li><strong>UN Convention on Biological Diversity</strong> – <a href="https://www.cbd.int/" target="_blank">cbd.int</a></li>
-        </ul>
-      </div>
-      
-      <div class="reference-category">
-        <h3>🌡️ Climate Change</h3>
-        <ul>
-          <li><strong>IPCC Sixth Assessment Report</strong> – <a href="https://www.ipcc.ch/report/ar6/wg1/" target="_blank">ipcc.ch</a></li>
-          <li><strong>NASA Global Climate Change</strong> – <a href="https://climate.nasa.gov/" target="_blank">climate.nasa.gov</a></li>
-          <li><strong>NOAA Climate.gov</strong> – <a href="https://www.climate.gov/" target="_blank">climate.gov</a></li>
-        </ul>
-      </div>
-      
-      <div class="reference-category">
-        <h3>💧 Natural Resources</h3>
-        <ul>
-          <li><strong>UNEP Global Resources Outlook 2024</strong> – <a href="https://www.unep.org/resources/Global-Resource-Outlook-2024" target="_blank">unep.org</a></li>
-          <li><strong>IRENA Renewable Energy Statistics</strong> – <a href="https://www.irena.org/publications/2023/Aug/Renewable-energy-statistics-2023" target="_blank">irena.org</a></li>
-          <li><strong>FAO State of the World's Forests</strong> – <a href="https://www.fao.org/state-of-forests/en/" target="_blank">fao.org</a></li>
-        </ul>
-      </div>
-      
-      <div class="reference-category">
-        <h3>🌍 Global Environmental Data</h3>
-        <ul>
-          <li><strong>UN Environment Programme</strong> – <a href="https://www.unep.org/" target="_blank">unep.org</a></li>
-          <li><strong>World Bank Environment Data</strong> – <a href="https://data.worldbank.org/topic/environment" target="_blank">data.worldbank.org</a></li>
-          <li><strong>European Environment Agency</strong> – <a href="https://www.eea.europa.eu/" target="_blank">eea.europa.eu</a></li>
-        </ul>
-      </div>
-      
-      <div class="reference-category">
-        <h3>📊 Scientific Research</h3>
-        <ul>
-          <li><strong>Nature Climate Change</strong> – <a href="https://www.nature.com/nclimate/" target="_blank">nature.com</a></li>
-          <li><strong>Science Environmental Research</strong> – <a href="https://www.science.org/topic/environment" target="_blank">science.org</a></li>
-          <li><strong>Environmental Research Letters</strong> – <a href="https://iopscience.iop.org/journal/1748-9326" target="_blank">iopscience.iop.org</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Me Section -->
-  <section id="about" class="section">
-    <h2>👤 About This Project</h2>
-    <div class="about-content">
-      <div class="about-text">
-        <p><strong>Project Creator:</strong> Keyur Mistry</p>
-        <p><strong>Contact:</strong> <a href="mailto:keyurmistry334@gmail.com">keyurmistry334@gmail.com</a></p>
-        <p><strong>Project Goal:</strong> This comprehensive environmental science website aims to provide accurate, up-to-date data and research findings to educate users about environmental challenges and solutions.</p>
-        <p><strong>Data Sources:</strong> All data presented is sourced from reputable international organizations including WHO, UNEP, IPCC, WWF, and peer-reviewed scientific publications.</p>
-        <p><strong>Last Updated:</strong> January 2025</p>
-      </div>
-      <div class="about-features">
-        <h3>🌱 Key Features:</h3>
-        <ul>
-          <li>Real-time environmental data and statistics</li>
-          <li>Interactive data visualizations</li>
-          <li>Comprehensive reference database</li>
-          <li>Mobile-responsive design</li>
-          <li>Regular data updates</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
+  <!-- Footer -->
   <footer>
-    <div class="footer-content">
-      <p>&copy; 2025 EnviroLearn. All Rights Reserved. | Data-driven environmental education</p>
-      <p>Built with ❤️ for environmental awareness and education</p>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>🌱 EnviroLearn</h3>
+          <p>Data-driven environmental education platform</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="pages/pollution.html">Pollution</a></li>
+            <li><a href="pages/ecology.html">Ecology</a></li>
+            <li><a href="pages/biodiversity.html">Biodiversity</a></li>
+            <li><a href="pages/data.html">Data</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="pages/climate.html">Climate Change</a></li>
+            <li><a href="pages/resources.html">Natural Resources</a></li>
+            <li><a href="pages/about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Created by Keyur Mistry</p>
+          <p>keyurmistry334@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EnviroLearn. All Rights Reserved. | Built with ❤️ for environmental awareness</p>
+      </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="scripts/main.js"></script>
+  <script src="scripts/home.js"></script>
 </body>
 </html>
